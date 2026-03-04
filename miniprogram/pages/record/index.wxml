@@ -1,0 +1,42 @@
+<view class="container">
+  <view class="header">
+    <text class="title">记录你的痛苦</text>
+    <text class="subtitle">每一次痛苦都是成长的机会</text>
+  </view>
+
+  <view class="content">
+    <view class="emotions-section">
+      <text class="section-label">选择你的情绪</text>
+      <view class="emotions-grid">
+        <view 
+          wx:for="{{emotions}}" 
+          wx:key="id"
+          class="emotion-card {{selectedEmotion === item.id ? 'active' : ''}}"
+          bindtap="onEmotionSelect"
+          data-emotion="{{item.id}}"
+        >
+          <view class="emotion-card-icon">{{item.icon}}</view>
+          <text class="emotion-card-label">{{item.label}}</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="description-section">
+      <text class="section-label">描述你的感受</text>
+      <textarea 
+        class="description-input"
+        placeholder="详细描述你的感受和发生的事情..."
+        placeholder-class="placeholder"
+        value="{{description}}"
+        bindinput="onDescriptionInput"
+        maxlength="500"
+      ></textarea>
+      <text class="char-count">{{description.length}}/500</text>
+    </view>
+
+    <view class="actions">
+      <button class="btn-cancel" bindtap="onCancel">取消</button>
+      <button class="btn-submit" bindtap="onSubmit">保存记录</button>
+    </view>
+  </view>
+</view>

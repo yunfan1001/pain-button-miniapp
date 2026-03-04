@@ -3,6 +3,7 @@
     "pages/home/index",
     "pages/login/index",
     "pages/pain-button/index",
+    "pages/record/index",
     "pages/profile/index",
     "pages/reflection/index"
   ],
