@@ -1,0 +1,42 @@
+<view class="container">
+  <view class="header">
+    <text class="title">痛苦按钮</text>
+    <text class="subtitle">Pain + Reflection = Progress</text>
+  </view>
+
+  <view class="content">
+    <view class="welcome-section">
+      <view class="user-info">
+        <image class="avatar" src="{{userInfo.avatarUrl}}" mode="aspectFill"></image>
+        <text class="nickname">{{userInfo.nickName}}</text>
+      </view>
+      
+      <view class="principles">
+        <view class="principle-item">
+          <text class="principle-text">"痛苦是成长的信号"</text>
+          <text class="principle-author">— Ray Dalio</text>
+        </view>
+        <view class="principle-item">
+          <text class="principle-text">"反思是改进的基础"</text>
+          <text class="principle-author">— 痛苦按钮</text>
+        </view>
+      </view>
+
+      <view class="guide">
+        <text class="guide-title">使用说明</text>
+        <view class="guide-item">
+          <text class="guide-num">1</text>
+          <text class="guide-text">点击中间的痛苦按钮记录你的情绪</text>
+        </view>
+        <view class="guide-item">
+          <text class="guide-num">2</text>
+          <text class="guide-text">选择情绪类型并描述发生了什么</text>
+        </view>
+        <view class="guide-item">
+          <text class="guide-num">3</text>
+          <text class="guide-text">稍后进入"我的"页面反思和制定计划</text>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>
