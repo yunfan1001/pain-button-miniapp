@@ -1,0 +1,85 @@
+<view class="container">
+  <view wx:if="{{loading}}" class="loading">
+    <text>加载中...</text>
+  </view>
+
+  <view wx:else class="content">
+    <!-- 原始记录 -->
+    <view class="original-record">
+      <view class="section-title">原始记录</view>
+      <view class="record-card">
+        <view class="record-header">
+          <text class="emotion-badge">{{emotionLabels[record.emotion]}}</text>
+          <text class="record-time">{{formatDate(record.timestamp)}}</text>
+        </view>
+        <text class="record-description">{{record.description}}</text>
+      </view>
+    </view>
+
+    <!-- 反思问题 -->
+    <view class="reflection-section">
+      <view class="section-title">反思与改进</view>
+      
+      <view class="question-item">
+        <text class="question-label">1. 这件事为什么让你痛苦？</text>
+        <text class="question-hint">深入思考这个事件触发了你的哪些期望或价值观</text>
+        <textarea 
+          class="question-input"
+          placeholder="输入你的想法..."
+          placeholder-class="placeholder"
+          value="{{questions.why}}"
+          data-field="why"
+          bindinput="onQuestionInput"
+          maxlength="300"
+        ></textarea>
+      </view>
+
+      <view class="question-item">
+        <text class="question-label">2. 根因是什么？</text>
+        <text class="question-hint">往深层思考，这个问题的根本原因是什么</text>
+        <textarea 
+          class="question-input"
+          placeholder="输入你的想法..."
+          placeholder-class="placeholder"
+          value="{{questions.root}}"
+          data-field="root"
+          bindinput="onQuestionInput"
+          maxlength="300"
+        ></textarea>
+      </view>
+
+      <view class="question-item">
+        <text class="question-label">3. 你能做什么避免重复？</text>
+        <text class="question-hint">列举具体的预防措施或改变</text>
+        <textarea 
+          class="question-input"
+          placeholder="输入你的想法..."
+          placeholder-class="placeholder"
+          value="{{questions.avoid}}"
+          data-field="avoid"
+          bindinput="onQuestionInput"
+          maxlength="300"
+        ></textarea>
+      </view>
+
+      <view class="question-item">
+        <text class="question-label">4. 你的行动计划是什么？</text>
+        <text class="question-hint">制定具体的、可执行的改进计划</text>
+        <textarea 
+          class="question-input"
+          placeholder="输入你的想法..."
+          placeholder-class="placeholder"
+          value="{{questions.action}}"
+          data-field="action"
+          bindinput="onQuestionInput"
+          maxlength="300"
+        ></textarea>
+      </view>
+    </view>
+
+    <!-- 操作按钮 -->
+    <view class="actions">
+      <button class="btn-save" bindtap="onSave">保存反思</button>
+    </view>
+  </view>
+</view>
