@@ -1,0 +1,160 @@
+.container {
+  min-height: 100vh;
+  background-color: #ffffff;
+  color: #333333;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  padding: 40rpx 30rpx 20rpx;
+  text-align: center;
+  border-bottom: 1rpx solid #eeeeee;
+}
+
+.title {
+  display: block;
+  font-size: 48rpx;
+  font-weight: bold;
+  margin-bottom: 10rpx;
+  color: #ff6b6b;
+}
+
+.subtitle {
+  display: block;
+  font-size: 28rpx;
+  color: #999999;
+}
+
+.content {
+  flex: 1;
+  padding: 40rpx 30rpx;
+}
+
+.auth-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400rpx;
+}
+
+.auth-title {
+  display: block;
+  font-size: 36rpx;
+  font-weight: bold;
+  margin-bottom: 20rpx;
+  text-align: center;
+}
+
+.auth-desc {
+  display: block;
+  font-size: 28rpx;
+  color: #666666;
+  text-align: center;
+  margin-bottom: 40rpx;
+  line-height: 1.6;
+}
+
+.auth-btn {
+  width: 100%;
+  background-color: #ff6b6b;
+  color: #ffffff;
+  border: none;
+  border-radius: 12rpx;
+  padding: 20rpx;
+  font-size: 32rpx;
+  font-weight: bold;
+}
+
+.welcome-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 40rpx;
+}
+
+.avatar {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 50%;
+  margin-bottom: 20rpx;
+  border: 3rpx solid #ff6b6b;
+}
+
+.nickname {
+  display: block;
+  font-size: 32rpx;
+  font-weight: bold;
+}
+
+.principles {
+  margin-bottom: 40rpx;
+}
+
+.principle-item {
+  background-color: #f5f5f5;
+  padding: 20rpx;
+  border-radius: 12rpx;
+  margin-bottom: 15rpx;
+  border-left: 4rpx solid #ff6b6b;
+}
+
+.principle-text {
+  display: block;
+  font-size: 28rpx;
+  color: #333333;
+  margin-bottom: 8rpx;
+  font-style: italic;
+}
+
+.principle-author {
+  display: block;
+  font-size: 24rpx;
+  color: #999999;
+}
+
+.guide {
+  background-color: #f5f5f5;
+  padding: 30rpx;
+  border-radius: 12rpx;
+}
+
+.guide-title {
+  display: block;
+  font-size: 32rpx;
+  font-weight: bold;
+  margin-bottom: 20rpx;
+}
+
+.guide-item {
+  display: flex;
+  margin-bottom: 15rpx;
+  align-items: flex-start;
+}
+
+.guide-num {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40rpx;
+  height: 40rpx;
+  background-color: #ff6b6b;
+  color: #ffffff;
+  border-radius: 50%;
+  font-weight: bold;
+  margin-right: 15rpx;
+  flex-shrink: 0;
+}
+
+.guide-text {
+  display: block;
+  font-size: 26rpx;
+  color: #666666;
+  line-height: 1.5;
+}
