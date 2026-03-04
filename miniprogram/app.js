@@ -48,6 +48,12 @@ App({
           self.globalData.openid = res.result.openid;
           // 保存到本地存储
           wx.setStorageSync('openid', res.result.openid);
+        } else if (res.errMsg) {
+          console.error('获取 openid 失败:', res.errMsg);
+          // 使用临时 openid 用于测试
+          const tempOpenid = 'test_openid_' + Date.now();
+          self.globalData.openid = tempOpenid;
+          wx.setStorageSync('openid', tempOpenid);
         }
       }
     });

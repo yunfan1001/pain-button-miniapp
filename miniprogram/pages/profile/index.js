@@ -29,6 +29,13 @@ Page({
       this.setData({
         userInfo: app.globalData.userInfo,
       });
+    } else {
+      this.setData({
+        userInfo: {
+          nickName: '测试用户',
+          avatarUrl: '',
+        }
+      });
     }
   },
 

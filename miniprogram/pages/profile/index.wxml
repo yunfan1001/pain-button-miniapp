@@ -1,7 +1,7 @@
 <view class="container">
   <view class="header">
     <view wx:if="{{userInfo}}" class="user-card">
-      <image class="avatar" src="{{userInfo.avatarUrl}}" mode="aspectFill"></image>
+      <image wx:if="{{userInfo.avatarUrl}}" class="avatar" src="{{userInfo.avatarUrl}}" mode="aspectFill"></image>
       <view class="user-details">
         <text class="nickname">{{userInfo.nickName}}</text>
         <text class="stats">已记录 {{painRecords.length}} 次痛苦</text>

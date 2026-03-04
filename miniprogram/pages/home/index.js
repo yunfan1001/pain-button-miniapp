@@ -32,7 +32,7 @@ Page({
       this.setData({
         userInfo: {
           nickName: '测试用户',
-          avatarUrl: 'https://mmbiz.qpic.cn/mmbiz_png/icTdbqWNd4nEZ7zPyHEQRQiZSHIVDXqWFicWkE7BTDZeGHQduKPOJrfSdJaIGThNQjaPll2g3TgMISJian7mCHSA/0',
+          avatarUrl: '',
         }
       });
     }

@@ -76,8 +76,11 @@ Page({
         icon: 'success',
         duration: 1500,
       });
+      // 延迟返回，确保用户看到成功提示
       setTimeout(() => {
-        wx.navigateBack();
+        wx.navigateBack({
+          delta: 1
+        });
       }, 1500);
     }).catch(err => {
       console.error('保存失败:', err);
@@ -85,6 +88,12 @@ Page({
         title: '保存失败，请重试',
         icon: 'none',
       });
+    });
+  },
+
+  onBack: function () {
+    wx.navigateBack({
+      delta: 1
     });
   },
 

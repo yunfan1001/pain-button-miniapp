@@ -1,7 +1,7 @@
 .container {
   min-height: 100vh;
-  background-color: #ffffff;
-  color: #333333;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #ffffff;
   display: flex;
   flex-direction: column;
 }
@@ -11,7 +11,7 @@
   align-items: center;
   justify-content: center;
   min-height: 100vh;
-  color: #999999;
+  color: rgba(255, 255, 255, 0.8);
   font-size: 28rpx;
 }
 
@@ -24,7 +24,9 @@
   font-size: 32rpx;
   font-weight: bold;
   margin-bottom: 20rpx;
-  color: #333333;
+  color: #ffffff;
+  padding-bottom: 12rpx;
+  border-bottom: 3rpx solid rgba(255, 255, 255, 0.3);
 }
 
 .original-record {
@@ -32,24 +34,25 @@
 }
 
 .record-card {
-  background-color: #f5f5f5;
-  padding: 20rpx;
-  border-radius: 12rpx;
-  border-left: 4rpx solid #ff6b6b;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 24rpx;
+  border-radius: 16rpx;
+  border-left: 6rpx solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 4rpx 15rpx rgba(0, 0, 0, 0.1);
 }
 
 .record-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 12rpx;
+  margin-bottom: 16rpx;
 }
 
 .emotion-badge {
   display: inline-block;
-  background-color: #ff6b6b;
+  background: linear-gradient(135deg, #ffd89b 0%, #19547b 100%);
   color: #ffffff;
-  padding: 6rpx 12rpx;
+  padding: 8rpx 16rpx;
   border-radius: 20rpx;
   font-size: 22rpx;
   font-weight: bold;
@@ -58,14 +61,14 @@
 .record-time {
   display: block;
   font-size: 22rpx;
-  color: #999999;
+  color: rgba(255, 255, 255, 0.7);
 }
 
 .record-description {
   display: block;
   font-size: 26rpx;
-  color: #666666;
-  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.8;
 }
 
 .reflection-section {
@@ -73,10 +76,12 @@
 }
 
 .question-item {
-  margin-bottom: 30rpx;
-  background-color: #f5f5f5;
-  padding: 20rpx;
-  border-radius: 12rpx;
+  margin-bottom: 24rpx;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 24rpx;
+  border-radius: 16rpx;
+  box-shadow: 0 4rpx 15rpx rgba(0, 0, 0, 0.1);
+  border-left: 4rpx solid rgba(255, 255, 255, 0.4);
 }
 
 .question-label {
@@ -84,46 +89,78 @@
   font-size: 28rpx;
   font-weight: bold;
   margin-bottom: 8rpx;
-  color: #333333;
+  color: #ffffff;
 }
 
 .question-hint {
   display: block;
   font-size: 22rpx;
-  color: #999999;
-  margin-bottom: 12rpx;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 16rpx;
   font-style: italic;
 }
 
 .question-input {
   width: 100%;
-  background-color: #ffffff;
-  color: #333333;
-  border: 1rpx solid #eeeeee;
-  border-radius: 8rpx;
-  padding: 12rpx;
+  background-color: rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+  border: 2rpx solid rgba(255, 255, 255, 0.4);
+  border-radius: 12rpx;
+  padding: 16rpx;
   font-size: 24rpx;
-  min-height: 120rpx;
+  min-height: 140rpx;
   box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+.question-input:focus {
+  border-color: rgba(255, 255, 255, 0.7);
+  background-color: rgba(255, 255, 255, 0.35);
 }
 
 .placeholder {
-  color: #cccccc;
+  color: rgba(255, 255, 255, 0.5);
 }
 
 .actions {
   display: flex;
   gap: 15rpx;
-  padding-bottom: 30rpx;
+  padding: 20rpx 30rpx 30rpx 30rpx;
+  background: rgba(255, 255, 255, 0.1);
+  border-top: 1rpx solid rgba(255, 255, 255, 0.2);
+}
+
+.btn-back {
+  flex: 1;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  border: none;
+  border-radius: 12rpx;
+  padding: 16rpx;
+  font-size: 28rpx;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-back:active {
+  background-color: rgba(255, 255, 255, 0.15);
+  transform: scale(0.98);
 }
 
 .btn-save {
   flex: 1;
-  background-color: #ff6b6b;
+  background: linear-gradient(135deg, #ffd89b 0%, #19547b 100%);
   color: #ffffff;
   border: none;
   border-radius: 12rpx;
-  padding: 15rpx;
+  padding: 16rpx;
   font-size: 28rpx;
   font-weight: bold;
+  box-shadow: 0 4rpx 15rpx rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.btn-save:active {
+  transform: scale(0.98);
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.25);
 }

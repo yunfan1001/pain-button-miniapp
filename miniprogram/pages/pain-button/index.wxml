@@ -1,51 +1,7 @@
 <view class="container">
   <view class="button-area">
-    <view class="pain-button" bindtap="onPainButtonTap">
+    <button class="pain-button" bindtap="onPainButtonTap">
       <text class="pain-icon">⚡</text>
-    </view>
-  </view>
-
-  <!-- 表单弹窗 -->
-  <view wx:if="{{showForm}}" class="modal-overlay" bindtap="onCancel">
-    <view class="modal-content" catchTap="{{true}}">
-      <view class="modal-header">
-        <text class="modal-title">记录你的痛苦</text>
-        <view class="close-btn" bindtap="onCancel">×</view>
-      </view>
-
-      <view class="form-section">
-        <text class="form-label">选择情绪类型</text>
-        <view class="emotion-grid">
-          <view 
-            wx:for="{{emotions}}" 
-            wx:key="id"
-            class="emotion-btn {{selectedEmotion === item.id ? 'active' : ''}}"
-            bindtap="onEmotionSelect"
-            data-emotion="{{item.id}}"
-          >
-            <text class="emotion-icon">{{item.icon}}</text>
-            <text class="emotion-label">{{item.label}}</text>
-          </view>
-        </view>
-      </view>
-
-      <view class="form-section">
-        <text class="form-label">描述发生了什么</text>
-        <textarea 
-          class="description-input"
-          placeholder="详细描述你的感受和发生的事情..."
-          placeholder-class="placeholder"
-          value="{{description}}"
-          bindinput="onDescriptionInput"
-          maxlength="500"
-        ></textarea>
-        <text class="char-count">{{description.length}}/500</text>
-      </view>
-
-      <view class="form-actions">
-        <button class="btn-cancel" bindtap="onCancel">取消</button>
-        <button class="btn-submit" bindtap="onSubmit">保存记录</button>
-      </view>
-    </view>
+    </button>
   </view>
 </view>
